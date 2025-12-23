@@ -1,0 +1,19 @@
+{
+  "name": "Magellan_BC95 CORPORATE",
+  "frameworks": "Arduino",
+  "keywords": "AIS, NB-IoT, BC95, Magellan, Quectel, BC95-G, BC95-B8", 
+  "description": "Arduino Library for AIS Magellan Corporate Version",
+  "url": "https://github.com/AIS-DeviceInnovation/Magellan_BC95",
+  "authors":
+  {
+    "name": "AIS IoT Alliance Program",
+    "maintainer": true
+  },
+  "repository":
+  {
+      "type": "git",
+      "url": "https://github.com/AIS-DeviceInnovation/Magellan_BC95.git"
+  }, 
+  "version": "2.1.2",
+  "platforms": "*"
+}
